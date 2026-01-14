@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hail 🪁
 
-<!--
-**ahmetpala2/ahmetpala2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Senior Machine Learning Engineer with a PhD in Mathematics.  
+I work on problems using deep learning, optimization, and signal processing. I use both data and models to build smart systems.
 
-Here are some ideas to get you started:
+🧠 Interests:
+- Robust learning with noisy, imbalanced, or incomplete data
+- Deep CNNs and self-supervised learning
+- Optimization and mathematical modeling
+- Signal processing (radar and acoustic signals) and time-series analysis 
+- Scalable ML for real-world systems and edge deployment
+- Game theory for strategic interactions, auctions, and resource allocation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📬 Links and profiles:
+[LinkedIn](https://no.linkedin.com/in/ahmet-pala-13v) • [GoogleScholar](https://scholar.google.com/citations?user=6SHnpaYAAAAJ&hl=en) • [ResearchGate](https://www.researchgate.net/profile/Ahmet-Pala-3) • [Email](mailto:ahmetpala.info@gmail.com)
